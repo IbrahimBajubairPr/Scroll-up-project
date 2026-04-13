@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 30px;
+    
+    font-family: monospace;
+    scroll-behavior: smooth;
+}
+h1{
+    text-transform: uppercase;
+    font-weight: 700;
+}
+section{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+#sec1{
+    background-color: aqua;
+}
+.scroll-down{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 50px;
+    /* border: 3px solid #fff; */
+    border-radius: 50px;
+}
+.scroll-down::before,
+.scroll-down::after{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 10px;
+    height: 10px;
+    border: 3px solid black;
+    border-top: none;
+    border-left: none;
+    animation: scroll 2s linear infinite;
+}
+.scroll-down::after{
+    top: 20px;
+    transform: translateX(-50%) rotate(45deg);
+    animation-delay: 0.5s;
+}
+@keyframes scroll {
+0%{
+    opacity: 0;;
+}
+30%
+{
+    opacity: 1;
+}
+60%{
+    opacity: 1;
+}
+100%
+{
+    opacity: 0;
+}
+}
+#sec2{
+    background-color: lightcoral;
+}
+#sec3{
+    background-color: lightgreen;
+}
+#sec4{
+    background-color: lightyellow;
+}
